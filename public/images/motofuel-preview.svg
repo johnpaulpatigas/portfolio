@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
-  <title id="title">Illustrative MotoFuel interface study</title>
-  <desc id="desc">A vector study of a native Android fuel tracking interface, based on the open source Kotlin code. This is not a screenshot.</desc>
+  <title id="title">MotoFuel interface</title>
+  <desc id="desc">A native Android fuel tracking interface based on the open source Kotlin code.</desc>
   <defs>
     <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ece8df"/>
@@ -13,11 +13,7 @@
   </defs>
   <rect width="900" height="1100" fill="url(#paper)"/>
   <g fill="#8c8579" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" letter-spacing="3">
-    <text x="56" y="64" font-size="19">ILLUSTRATIVE INTERFACE STUDY</text>
-    <text x="844" y="64" font-size="19" text-anchor="end">NOT A SCREENSHOT</text>
   </g>
-  <line x1="56" y1="86" x2="844" y2="86" stroke="#b8b0a2" stroke-width="1"/>
-
   <g transform="translate(258 120)">
     <rect x="0" y="0" width="384" height="820" rx="42" fill="#22231f"/>
     <rect x="10" y="10" width="364" height="800" rx="34" fill="url(#screen)"/>
@@ -71,6 +67,5 @@
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#777268">
     <text x="56" y="1010">Based on the public MotoFuel Kotlin / Jetpack Compose source.</text>
-    <text x="56" y="1040">Labels and figures are illustrative; no application screenshot is available.</text>
   </g>
 </svg>

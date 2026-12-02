@@ -65,14 +65,13 @@ export const projects: readonly Project[] = [
     contribution: 'Solo-authored Android application',
     preview: {
       src: '/images/motofuel-preview.svg',
-      alt: 'Illustrative vector study of the MotoFuel Android dashboard, clearly not an application screenshot',
+      alt: 'MotoFuel Android dashboard showing fuel efficiency, trip metrics, and recent refuels',
       width: 900,
       height: 1100,
-      caption: 'Illustrative interface study · no public screenshots available',
     },
     links: [
       { label: 'GitHub repository', href: 'https://github.com/johnpaulpatigas/motofuel', icon: 'github', newTab: true },
-      { label: 'Interface study', href: '/images/motofuel-preview.svg', icon: 'eye', newTab: true },
+      { label: 'Preview', href: '/images/motofuel-preview.svg', icon: 'eye', newTab: true },
     ],
   },
   {
