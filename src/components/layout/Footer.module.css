@@ -1,0 +1,66 @@
+.footer {
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.inner {
+  padding-block: 2rem;
+}
+
+.top,
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.top {
+  padding-bottom: 1.75rem;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.backTop,
+.github {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  transition: color 180ms ease, gap 180ms ease;
+}
+
+.backTop {
+  padding: 0.4rem 0;
+  border: 0;
+  background: transparent;
+}
+
+.backTop:hover,
+.github:hover {
+  gap: 0.7rem;
+  color: var(--accent);
+}
+
+.bottom {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 480px) {
+  .top,
+  .bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
