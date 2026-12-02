@@ -1,0 +1,75 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+}
+
+.details,
+.formPanel {
+  min-width: 0;
+}
+
+.lead {
+  max-width: 34ch;
+  margin-bottom: 2.5rem;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.3;
+}
+
+.methods {
+  border-top: 1px solid var(--line);
+}
+
+.methods li {
+  display: grid;
+  gap: 0.25rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.methodLabel {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.methodLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  font-size: 0.95rem;
+  transition: color 180ms ease;
+}
+
+.methodLink:hover {
+  color: var(--accent);
+}
+
+.formPanel {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.formTitle {
+  margin-bottom: 1.75rem;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lead {
+    max-width: 50ch;
+  }
+}
