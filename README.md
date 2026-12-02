@@ -4,6 +4,19 @@ A single-page portfolio for John Paul Patigas, a fourth-year Information Technol
 
 It features **Liveness** (browser-based face verification), **MotoFuel** (native Android fuel tracking), and **PFAS Digital Playground** (probabilistic toxicokinetic simulation).
 
+## Live site
+
+[View the deployed portfolio](https://johnpaulpatigas.github.io/portfolio/)
+
+## Screenshots
+
+![Portfolio screenshot 1](public/screenshots/screenshot1.webp)
+![Portfolio screenshot 2](public/screenshots/screenshot2.webp)
+![Portfolio screenshot 3](public/screenshots/screenshot3.webp)
+![Portfolio screenshot 4](public/screenshots/screenshot4.webp)
+![Portfolio screenshot 5](public/screenshots/screenshot5.webp)
+![Portfolio screenshot 6](public/screenshots/screenshot6.webp)
+
 ## Technologies
 
 - React 19 + TypeScript
