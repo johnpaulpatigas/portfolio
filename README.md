@@ -1,32 +1,59 @@
-# React + TypeScript + Vite
+# Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A single-page portfolio for John Paul Patigas, a fourth-year Information Technology student at Cordova Public College.
 
-Currently, two official plugins are available:
+It features **Liveness** (browser-based face verification), **MotoFuel** (native Android fuel tracking), and **PFAS Digital Playground** (probabilistic toxicokinetic simulation).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies
 
-## React Compiler
+- React 19 + TypeScript
+- Vite 8
+- Custom CSS with CSS Modules and design tokens
+- Lucide React icons
+- Motion for scroll reveals
+- Oxlint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting started
 
-## Expanding the Oxlint configuration
+Prerequisites: Node.js 18+ and npm.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+git clone https://github.com/johnpaulpatigas/portfolio.git
+cd portfolio
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open the local URL printed by Vite (usually <http://localhost:5173>).
+
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run typecheck` | Run strict TypeScript checks |
+| `npm run lint` | Run Oxlint |
+| `npm run build` | Typecheck and build production assets into `dist/` |
+| `npm run preview` | Preview the production build locally |
+
+## Project structure
+
+```text
+src/
+├── components/
+│   ├── contact/     Contact form
+│   ├── layout/      Header and footer
+│   ├── projects/    Project presentation components
+│   ├── sections/    Hero, About, Projects, Contact
+│   └── ui/          Reusable UI primitives
+├── content/         Editable site copy and project data
+├── hooks/           Theme and active-section hooks
+├── index.css        Design tokens, reset, and shared utilities
+├── App.tsx           Section composition
+└── main.tsx          React entry point
+public/
+├── fonts/           Self-hosted Instrument Serif files
+├── images/          Project preview images
+├── favicon.svg
+└── og-image.png
+```

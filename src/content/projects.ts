@@ -37,7 +37,7 @@ export const projects: readonly Project[] = [
     title: 'Liveness',
     eyebrow: 'Browser-based face verification',
     description:
-      'An active liveness detection and face verification platform with a JavaScript SDK. Blink and head-turn challenges, landmark tracking, and face descriptor matching run in the browser with MediaPipe and TensorFlow.js, supported by a dashboard for API keys and verification logs.',
+      'A face verification platform with active liveness checks and a JavaScript SDK. MediaPipe and TensorFlow.js run blink and head-turn challenges, track facial landmarks, and compare face descriptors in the browser. The dashboard manages API keys and verification logs.',
     highlights: ['Active liveness challenges', 'Face feature matching', 'SaaS dashboard, API and SDK'],
     tags: ['React', 'TypeScript', 'JavaScript', 'Node.js', 'Express', 'PostgreSQL', 'MediaPipe', 'TensorFlow.js'],
     contribution: 'Primary contributor in a three-person repository',
@@ -59,7 +59,7 @@ export const projects: readonly Project[] = [
     title: 'MotoFuel',
     eyebrow: 'Native Android · fuel tracking',
     description:
-      'A native Android app for logging refuels by odometer and tracking motorcycle fuel economy over time. Its on-device engine combines recursive least squares estimation with CUSUM change detection, so partial tank fill-ups still produce useful efficiency estimates.',
+      'A native Android app for logging refuels by odometer and tracking motorcycle fuel economy. It estimates efficiency on the device with recursive least squares and detects changes with CUSUM, so partial fill-ups can still inform the estimate.',
     highlights: ['Odometer-based fuel log', 'RLS efficiency estimation', 'Compose analytics and history'],
     tags: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Room', 'Hilt'],
     contribution: 'Solo-authored Android application',
@@ -80,7 +80,7 @@ export const projects: readonly Project[] = [
     title: 'PFAS Digital Playground',
     eyebrow: 'Scientific simulation platform',
     description:
-      'An interactive tool for probabilistic toxicokinetic modeling of PFAS exposure among Filipino women. Monte Carlo, Latin Hypercube Sampling, and hybrid sampling run in a Web Worker while the interface exposes parameter distributions, compound references, multiple charts, cohort comparison, and CSV/JSON exports.',
+      'An interactive tool for modeling PFAS exposure among Filipino women with probabilistic toxicokinetics. Monte Carlo, Latin Hypercube, and hybrid sampling run in a Web Worker. Users can adjust parameter distributions, consult compound references, compare cohorts, view charts, and export CSV or JSON results.',
     highlights: ['Monte Carlo + Latin Hypercube Sampling', 'One-compartment toxicokinetics', 'Sensitivity analysis and exports'],
     tags: ['React 19', 'TypeScript', 'Vite', 'Zustand', 'Recharts', 'KaTeX', 'Web Workers', 'Tailwind CSS'],
     contribution: 'Solo-authored research-oriented application',
