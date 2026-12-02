@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative MotoFuel interface study</title>
+  <desc id="desc">A vector study of a native Android fuel tracking interface, based on the open source Kotlin code. This is not a screenshot.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ece8df"/>
+      <stop offset="1" stop-color="#ded8cc"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfaf7"/>
+      <stop offset="1" stop-color="#f2efe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#paper)"/>
+  <g fill="#8c8579" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" letter-spacing="3">
+    <text x="56" y="64" font-size="19">ILLUSTRATIVE INTERFACE STUDY</text>
+    <text x="844" y="64" font-size="19" text-anchor="end">NOT A SCREENSHOT</text>
+  </g>
+  <line x1="56" y1="86" x2="844" y2="86" stroke="#b8b0a2" stroke-width="1"/>
+
+  <g transform="translate(258 120)">
+    <rect x="0" y="0" width="384" height="820" rx="42" fill="#22231f"/>
+    <rect x="10" y="10" width="364" height="800" rx="34" fill="url(#screen)"/>
+    <rect x="148" y="24" width="88" height="18" rx="9" fill="#22231f"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text x="40" y="84" fill="#1d1e1a" font-size="28" font-weight="600">MotoFuel</text>
+      <text x="40" y="112" fill="#777268" font-size="15">Ride dashboard</text>
+      <circle cx="330" cy="92" r="17" fill="none" stroke="#b94b2b" stroke-width="2"/>
+      <path d="M323 92h14M330 85v14" stroke="#b94b2b" stroke-width="2" stroke-linecap="round"/>
+
+      <rect x="40" y="140" width="304" height="190" rx="16" fill="#1f211d"/>
+      <text x="64" y="178" fill="#c8c3b8" font-size="13" letter-spacing="2">ESTIMATED EFFICIENCY</text>
+      <text x="64" y="240" fill="#f8f5ee" font-size="52" font-family="Georgia, serif">7.84</text>
+      <text x="206" y="239" fill="#c8c3b8" font-size="18">km/L</text>
+      <text x="64" y="274" fill="#e07a4f" font-size="14">↗ 0.36 after last 6 refuels</text>
+      <path d="M64 304 L104 296 L144 302 L184 284 L224 290 L264 272 L304 278 L320 268" fill="none" stroke="#e07a4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="64" y1="318" x2="320" y2="318" stroke="#4a4c45" stroke-width="1"/>
+
+      <text x="40" y="375" fill="#1d1e1a" font-size="17" font-weight="600">Trip metrics</text>
+      <rect x="40" y="392" width="144" height="96" rx="12" fill="#e9e5dc"/>
+      <text x="58" y="422" fill="#777268" font-size="12" letter-spacing="1">DISTANCE</text>
+      <text x="58" y="460" fill="#1d1e1a" font-size="26" font-family="Georgia, serif">184.6 km</text>
+      <rect x="200" y="392" width="144" height="96" rx="12" fill="#e9e5dc"/>
+      <text x="218" y="422" fill="#777268" font-size="12" letter-spacing="1">LAST FILL</text>
+      <text x="218" y="460" fill="#1d1e1a" font-size="26" font-family="Georgia, serif">23.5 L</text>
+
+      <text x="40" y="535" fill="#1d1e1a" font-size="17" font-weight="600">Recent refuels</text>
+      <line x1="40" y1="552" x2="344" y2="552" stroke="#d5d0c5" stroke-width="1"/>
+      <g fill="#1d1e1a" font-size="15">
+        <text x="40" y="590">18,420 km</text><text x="344" y="590" text-anchor="end">23.5 L</text>
+        <text x="40" y="642">18,236 km</text><text x="344" y="642" text-anchor="end">21.0 L</text>
+        <text x="40" y="694">18,041 km</text><text x="344" y="694" text-anchor="end">24.8 L</text>
+      </g>
+      <g fill="#8c8579" font-size="12">
+        <text x="40" y="610">Dec 02 · station</text><text x="344" y="610" text-anchor="end">7.92 km/L</text>
+        <text x="40" y="662">Nov 24 · station</text><text x="344" y="662" text-anchor="end">8.10 km/L</text>
+        <text x="40" y="714">Nov 15 · station</text><text x="344" y="714" text-anchor="end">7.66 km/L</text>
+      </g>
+      <line x1="40" y1="628" x2="344" y2="628" stroke="#e6e1d7" stroke-width="1"/>
+      <line x1="40" y1="680" x2="344" y2="680" stroke="#e6e1d7" stroke-width="1"/>
+
+      <line x1="40" y1="748" x2="344" y2="748" stroke="#d5d0c5" stroke-width="1"/>
+      <g text-anchor="middle" font-size="12">
+        <text x="80" y="781" fill="#b94b2b" font-weight="600">Dashboard</text>
+        <text x="192" y="781" fill="#8c8579">History</text>
+        <text x="304" y="781" fill="#8c8579">Analytics</text>
+      </g>
+    </g>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#777268">
+    <text x="56" y="1010">Based on the public MotoFuel Kotlin / Jetpack Compose source.</text>
+    <text x="56" y="1040">Labels and figures are illustrative; no application screenshot is available.</text>
+  </g>
+</svg>
