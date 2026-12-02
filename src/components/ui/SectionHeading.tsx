@@ -2,7 +2,7 @@ interface SectionHeadingProps {
   id: string
   number: string
   title: string
-  note: string
+  note?: string
 }
 
 export function SectionHeading({ id, number, title, note }: SectionHeadingProps) {
@@ -12,7 +12,7 @@ export function SectionHeading({ id, number, title, note }: SectionHeadingProps)
         <span className="eyebrow">{number} / Section</span>
         <h2 id={id} className="section-head__title">{title}</h2>
       </div>
-      <p className="section-head__note">{note}</p>
+      {note && <p className="section-head__note">{note}</p>}
     </header>
   )
 }
