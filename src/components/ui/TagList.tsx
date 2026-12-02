@@ -1,6 +1,6 @@
 interface TagListProps {
-  items: readonly string[]
-  label: string
+  items: readonly string[];
+  label: string;
 }
 
 export function TagList({ items, label }: TagListProps) {
@@ -12,5 +12,5 @@ export function TagList({ items, label }: TagListProps) {
         </li>
       ))}
     </ul>
-  )
+  );
 }

@@ -11,7 +11,8 @@ It features **Liveness** (browser-based face verification), **MotoFuel** (native
 - Custom CSS with CSS Modules and design tokens
 - Lucide React icons
 - Motion for scroll reveals
-- Oxlint
+- Oxlint for linting
+- Biome for formatting
 
 ## Getting started
 
@@ -28,13 +29,15 @@ Open the local URL printed by Vite (usually <http://localhost:5173>).
 
 ## Commands
 
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run typecheck` | Run strict TypeScript checks |
-| `npm run lint` | Run Oxlint |
-| `npm run build` | Typecheck and build production assets into `dist/` |
-| `npm run preview` | Preview the production build locally |
+| Command                | Purpose                                            |
+| ---------------------- | -------------------------------------------------- |
+| `npm run dev`          | Start the Vite development server                  |
+| `npm run typecheck`    | Run strict TypeScript checks                       |
+| `npm run lint`         | Run Oxlint                                         |
+| `npm run format`       | Format files with Biome                            |
+| `npm run format:check` | Check formatting with Biome                        |
+| `npm run build`        | Typecheck and build production assets into `dist/` |
+| `npm run preview`      | Preview the production build locally               |
 
 ## Project structure
 

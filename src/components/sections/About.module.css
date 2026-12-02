@@ -67,7 +67,7 @@
 }
 
 .interests li::before {
-  content: '';
+  content: "";
   width: 0.4rem;
   height: 0.4rem;
   background: var(--accent);

@@ -1,18 +1,18 @@
-import { Footer } from './components/layout/Footer'
-import { Header } from './components/layout/Header'
-import { About } from './components/sections/About'
-import { Contact } from './components/sections/Contact'
-import { Hero } from './components/sections/Hero'
-import { Projects } from './components/sections/Projects'
-import { site, type SectionId } from './content/site'
-import { useActiveSection } from './hooks/useActiveSection'
-import { useTheme } from './hooks/useTheme'
+import { Footer } from "./components/layout/Footer";
+import { Header } from "./components/layout/Header";
+import { About } from "./components/sections/About";
+import { Contact } from "./components/sections/Contact";
+import { Hero } from "./components/sections/Hero";
+import { Projects } from "./components/sections/Projects";
+import { site, type SectionId } from "./content/site";
+import { useActiveSection } from "./hooks/useActiveSection";
+import { useTheme } from "./hooks/useTheme";
 
-const sectionIds: readonly SectionId[] = site.navigation.map((item) => item.id)
+const sectionIds: readonly SectionId[] = site.navigation.map((item) => item.id);
 
 function App() {
-  const { theme, toggleTheme } = useTheme()
-  const activeId = useActiveSection(sectionIds)
+  const { theme, toggleTheme } = useTheme();
+  const activeId = useActiveSection(sectionIds);
 
   return (
     <>
@@ -28,7 +28,7 @@ function App() {
       </main>
       <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

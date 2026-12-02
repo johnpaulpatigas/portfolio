@@ -1,56 +1,56 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from "react";
 
-export type Theme = 'light' | 'dark'
+export type Theme = "light" | "dark";
 
-const STORAGE_KEY = 'jpp-portfolio-theme'
+const STORAGE_KEY = "jpp-portfolio-theme";
 
 function readPreference(): Theme {
-  if (typeof window === 'undefined') return 'light'
+  if (typeof window === "undefined") return "light";
 
   try {
-    const stored = window.localStorage.getItem(STORAGE_KEY)
-    if (stored === 'light' || stored === 'dark') return stored
+    const stored = window.localStorage.getItem(STORAGE_KEY);
+    if (stored === "light" || stored === "dark") return stored;
   } catch {
     // Storage can be unavailable in private browsing; fall back to the system setting.
   }
 
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 }
 
 export function useTheme() {
-  const [theme, setTheme] = useState<Theme>(readPreference)
+  const [theme, setTheme] = useState<Theme>(readPreference);
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme
-  }, [theme])
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
 
   useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: dark)')
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
 
     const handleChange = (event: MediaQueryListEvent) => {
       try {
-        if (window.localStorage.getItem(STORAGE_KEY)) return
+        if (window.localStorage.getItem(STORAGE_KEY)) return;
       } catch {
         // Continue with the system preference when storage is unavailable.
       }
 
-      setTheme(event.matches ? 'dark' : 'light')
-    }
+      setTheme(event.matches ? "dark" : "light");
+    };
 
-    media.addEventListener('change', handleChange)
-    return () => media.removeEventListener('change', handleChange)
-  }, [])
+    media.addEventListener("change", handleChange);
+    return () => media.removeEventListener("change", handleChange);
+  }, []);
 
   const toggleTheme = useCallback(() => {
-    const next = theme === 'dark' ? 'light' : 'dark'
-    setTheme(next)
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
 
     try {
-      window.localStorage.setItem(STORAGE_KEY, next)
+      window.localStorage.setItem(STORAGE_KEY, next);
     } catch {
       // The theme still applies for this session if persistence is blocked.
     }
-  }, [theme])
+  }, [theme]);
 
-  return { theme, toggleTheme }
+  return { theme, toggleTheme };
 }

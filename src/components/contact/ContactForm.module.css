@@ -28,7 +28,9 @@
   background: var(--surface);
   color: var(--ink);
   font-size: 0.95rem;
-  transition: border-color 180ms ease, box-shadow 180ms ease;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
 }
 
 .field textarea {
@@ -62,7 +64,7 @@
 }
 
 .error:not(:empty)::before {
-  content: '! ';
+  content: "! ";
   font-weight: 700;
 }
 

@@ -1,17 +1,17 @@
-import type { ReactNode } from 'react'
-import { motion, useReducedMotion } from 'motion/react'
+import type { ReactNode } from "react";
+import { motion, useReducedMotion } from "motion/react";
 
 interface RevealProps {
-  children: ReactNode
-  className?: string
-  delay?: number
+  children: ReactNode;
+  className?: string;
+  delay?: number;
 }
 
 export function Reveal({ children, className, delay = 0 }: RevealProps) {
-  const reduceMotion = useReducedMotion()
+  const reduceMotion = useReducedMotion();
 
   if (reduceMotion) {
-    return <div className={className}>{children}</div>
+    return <div className={className}>{children}</div>;
   }
 
   return (
@@ -24,5 +24,5 @@ export function Reveal({ children, className, delay = 0 }: RevealProps) {
     >
       {children}
     </motion.div>
-  )
+  );
 }

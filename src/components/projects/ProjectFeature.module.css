@@ -85,7 +85,7 @@
 }
 
 .highlights li::before {
-  content: '';
+  content: "";
   flex: none;
   width: 1rem;
   height: 1px;
@@ -171,7 +171,6 @@
   .motofuel .mediaFrame {
     height: clamp(26rem, 90vw, 34rem);
   }
-
 }
 
 @media (max-width: 480px) {

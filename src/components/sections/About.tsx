@@ -1,19 +1,15 @@
-import { site } from '../../content/site'
-import { Reveal } from '../ui/Reveal'
-import { SectionHeading } from '../ui/SectionHeading'
-import { TagList } from '../ui/TagList'
-import styles from './About.module.css'
+import { site } from "../../content/site";
+import { Reveal } from "../ui/Reveal";
+import { SectionHeading } from "../ui/SectionHeading";
+import { TagList } from "../ui/TagList";
+import styles from "./About.module.css";
 
 export function About() {
   return (
     <section id="about" className="section" aria-labelledby="about-title">
       <div className="container">
         <Reveal>
-          <SectionHeading
-            id="about-title"
-            number="02"
-            title="About"
-          />
+          <SectionHeading id="about-title" number="02" title="About" />
         </Reveal>
 
         <div className={styles.grid}>
@@ -61,5 +57,5 @@ export function About() {
         </div>
       </div>
     </section>
-  )
+  );
 }

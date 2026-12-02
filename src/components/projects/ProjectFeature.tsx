@@ -1,14 +1,14 @@
-import type { Project } from '../../content/projects'
-import { TagList } from '../ui/TagList'
-import { ProjectLinks } from './ProjectLinks'
-import styles from './ProjectFeature.module.css'
+import type { Project } from "../../content/projects";
+import { TagList } from "../ui/TagList";
+import { ProjectLinks } from "./ProjectLinks";
+import styles from "./ProjectFeature.module.css";
 
 interface ProjectFeatureProps {
-  project: Project
+  project: Project;
 }
 
 export function ProjectFeature({ project }: ProjectFeatureProps) {
-  const titleId = `project-${project.id}-title`
+  const titleId = `project-${project.id}-title`;
 
   return (
     <article className={`${styles.article} ${styles[project.id]}`} aria-labelledby={titleId}>
@@ -55,5 +55,5 @@ export function ProjectFeature({ project }: ProjectFeatureProps) {
         </figure>
       </div>
     </article>
-  )
+  );
 }

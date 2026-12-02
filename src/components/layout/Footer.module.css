@@ -32,7 +32,9 @@
   gap: 0.45rem;
   color: var(--muted);
   font-size: 0.82rem;
-  transition: color 180ms ease, gap 180ms ease;
+  transition:
+    color 180ms ease,
+    gap 180ms ease;
 }
 
 .backTop {

@@ -1,104 +1,106 @@
-import { CheckCircle2, LoaderCircle, Send, X } from 'lucide-react'
-import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from 'react'
-import styles from './ContactForm.module.css'
+import { CheckCircle2, LoaderCircle, Send, X } from "lucide-react";
+import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from "react";
+import styles from "./ContactForm.module.css";
 
-type FieldName = 'name' | 'email' | 'message'
-type FieldErrors = Partial<Record<FieldName, string>>
-type FormStatus = 'idle' | 'validating' | 'success'
+type FieldName = "name" | "email" | "message";
+type FieldErrors = Partial<Record<FieldName, string>>;
+type FormStatus = "idle" | "validating" | "success";
 
 interface FormValues {
-  name: string
-  email: string
-  message: string
+  name: string;
+  email: string;
+  message: string;
 }
 
-const emptyValues: FormValues = { name: '', email: '', message: '' }
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const emptyValues: FormValues = { name: "", email: "", message: "" };
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function validate(values: FormValues): FieldErrors {
-  const errors: FieldErrors = {}
+  const errors: FieldErrors = {};
 
-  if (!values.name.trim()) errors.name = 'Enter your name.'
+  if (!values.name.trim()) errors.name = "Enter your name.";
   if (!values.email.trim()) {
-    errors.email = 'Enter your email address.'
+    errors.email = "Enter your email address.";
   } else if (!emailPattern.test(values.email.trim())) {
-    errors.email = 'Enter a valid email address, for example you@example.com.'
+    errors.email = "Enter a valid email address, for example you@example.com.";
   }
-  if (!values.message.trim()) errors.message = 'Enter a message.'
+  if (!values.message.trim()) errors.message = "Enter a message.";
 
-  return errors
+  return errors;
 }
 
 export function ContactForm() {
-  const [values, setValues] = useState<FormValues>(emptyValues)
-  const [errors, setErrors] = useState<FieldErrors>({})
-  const [status, setStatus] = useState<FormStatus>('idle')
-  const timerRef = useRef<number | null>(null)
-  const successRef = useRef<HTMLDivElement>(null)
+  const [values, setValues] = useState<FormValues>(emptyValues);
+  const [errors, setErrors] = useState<FieldErrors>({});
+  const [status, setStatus] = useState<FormStatus>("idle");
+  const timerRef = useRef<number | null>(null);
+  const successRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     return () => {
-      if (timerRef.current !== null) window.clearTimeout(timerRef.current)
-    }
-  }, [])
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
+    };
+  }, []);
 
   useEffect(() => {
-    if (status === 'success') successRef.current?.focus()
-  }, [status])
+    if (status === "success") successRef.current?.focus();
+  }, [status]);
 
   const handleChange =
-    (field: FieldName) =>
-    (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-      setValues((current) => ({ ...current, [field]: event.target.value }))
+    (field: FieldName) => (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+      setValues((current) => ({ ...current, [field]: event.target.value }));
       setErrors((current) => {
-        if (!current[field]) return current
-        const next = { ...current }
-        delete next[field]
-        return next
-      })
+        if (!current[field]) return current;
+        const next = { ...current };
+        delete next[field];
+        return next;
+      });
 
-      if (status === 'success') setStatus('idle')
-    }
+      if (status === "success") setStatus("idle");
+    };
 
   const handleBlur = (field: FieldName) => () => {
     setErrors((current) => {
-      const fieldError = validate(values)[field]
-      if (fieldError === current[field]) return current
-      const next = { ...current }
-      if (fieldError) next[field] = fieldError
-      else delete next[field]
-      return next
-    })
-  }
+      const fieldError = validate(values)[field];
+      if (fieldError === current[field]) return current;
+      const next = { ...current };
+      if (fieldError) next[field] = fieldError;
+      else delete next[field];
+      return next;
+    });
+  };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
+    event.preventDefault();
 
-    const nextErrors = validate(values)
-    setErrors(nextErrors)
+    const nextErrors = validate(values);
+    setErrors(nextErrors);
 
-    const firstInvalid = (['name', 'email', 'message'] as const).find((field) => nextErrors[field])
+    const firstInvalid = (["name", "email", "message"] as const).find((field) => nextErrors[field]);
     if (firstInvalid) {
-      document.getElementById(`contact-${firstInvalid}`)?.focus()
-      return
+      document.getElementById(`contact-${firstInvalid}`)?.focus();
+      return;
     }
 
-    setStatus('validating')
+    setStatus("validating");
     timerRef.current = window.setTimeout(() => {
-      setValues(emptyValues)
-      setStatus('success')
-      timerRef.current = null
-    }, 650)
-  }
+      setValues(emptyValues);
+      setStatus("success");
+      timerRef.current = null;
+    }, 650);
+  };
 
-  const dismissConfirmation = () => setStatus('idle')
-  const isBusy = status === 'validating'
+  const dismissConfirmation = () => setStatus("idle");
+  const isBusy = status === "validating";
 
   return (
     <form className={styles.form} onSubmit={handleSubmit} noValidate>
       <div className={styles.field}>
         <label htmlFor="contact-name">
-          Name <span className={styles.required} aria-hidden="true">*</span>
+          Name{" "}
+          <span className={styles.required} aria-hidden="true">
+            *
+          </span>
         </label>
         <input
           id="contact-name"
@@ -107,8 +109,8 @@ export function ContactForm() {
           autoComplete="name"
           placeholder="Your name"
           value={values.name}
-          onChange={handleChange('name')}
-          onBlur={handleBlur('name')}
+          onChange={handleChange("name")}
+          onBlur={handleBlur("name")}
           aria-invalid={Boolean(errors.name)}
           aria-describedby="contact-name-error"
           required
@@ -120,7 +122,10 @@ export function ContactForm() {
 
       <div className={styles.field}>
         <label htmlFor="contact-email">
-          Email <span className={styles.required} aria-hidden="true">*</span>
+          Email{" "}
+          <span className={styles.required} aria-hidden="true">
+            *
+          </span>
         </label>
         <input
           id="contact-email"
@@ -129,8 +134,8 @@ export function ContactForm() {
           autoComplete="email"
           placeholder="you@example.com"
           value={values.email}
-          onChange={handleChange('email')}
-          onBlur={handleBlur('email')}
+          onChange={handleChange("email")}
+          onBlur={handleBlur("email")}
           aria-invalid={Boolean(errors.email)}
           aria-describedby="contact-email-error"
           required
@@ -142,7 +147,10 @@ export function ContactForm() {
 
       <div className={styles.field}>
         <label htmlFor="contact-message">
-          Message <span className={styles.required} aria-hidden="true">*</span>
+          Message{" "}
+          <span className={styles.required} aria-hidden="true">
+            *
+          </span>
         </label>
         <textarea
           id="contact-message"
@@ -150,8 +158,8 @@ export function ContactForm() {
           rows={5}
           placeholder="What would you like to discuss?"
           value={values.message}
-          onChange={handleChange('message')}
-          onBlur={handleBlur('message')}
+          onChange={handleChange("message")}
+          onBlur={handleBlur("message")}
           aria-invalid={Boolean(errors.message)}
           aria-describedby="contact-message-error"
           required
@@ -167,7 +175,7 @@ export function ContactForm() {
         disabled={isBusy}
         aria-busy={isBusy}
       >
-        {isBusy ? 'Validating…' : 'Send message'}
+        {isBusy ? "Validating…" : "Send message"}
         {isBusy ? (
           <LoaderCircle size={16} strokeWidth={1.8} className={styles.spinner} aria-hidden="true" />
         ) : (
@@ -175,7 +183,7 @@ export function ContactForm() {
         )}
       </button>
 
-      {status === 'success' && (
+      {status === "success" && (
         <div ref={successRef} className={styles.success} role="status" tabIndex={-1}>
           <CheckCircle2 size={19} strokeWidth={1.8} aria-hidden="true" />
           <div className={styles.successCopy}>
@@ -193,5 +201,5 @@ export function ContactForm() {
         </div>
       )}
     </form>
-  )
+  );
 }

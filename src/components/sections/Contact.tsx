@@ -1,21 +1,17 @@
-import { ArrowUpRight, Mail } from 'lucide-react'
-import { site } from '../../content/site'
-import { ContactForm } from '../contact/ContactForm'
-import { GitHubIcon } from '../ui/GitHubIcon'
-import { Reveal } from '../ui/Reveal'
-import { SectionHeading } from '../ui/SectionHeading'
-import styles from './Contact.module.css'
+import { ArrowUpRight, Mail } from "lucide-react";
+import { site } from "../../content/site";
+import { ContactForm } from "../contact/ContactForm";
+import { GitHubIcon } from "../ui/GitHubIcon";
+import { Reveal } from "../ui/Reveal";
+import { SectionHeading } from "../ui/SectionHeading";
+import styles from "./Contact.module.css";
 
 export function Contact() {
   return (
     <section id="contact" className="section" aria-labelledby="contact-title">
       <div className="container">
         <Reveal>
-          <SectionHeading
-            id="contact-title"
-            number="04"
-            title="Contact"
-          />
+          <SectionHeading id="contact-title" number="04" title="Contact" />
         </Reveal>
 
         <div className={styles.grid}>
@@ -55,5 +51,5 @@ export function Contact() {
         </div>
       </div>
     </section>
-  )
+  );
 }

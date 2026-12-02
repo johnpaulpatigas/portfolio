@@ -1,8 +1,8 @@
-import { ArrowRight, ArrowUpRight } from 'lucide-react'
-import { site } from '../../content/site'
-import { GitHubIcon } from '../ui/GitHubIcon'
-import { Reveal } from '../ui/Reveal'
-import styles from './Hero.module.css'
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { site } from "../../content/site";
+import { GitHubIcon } from "../ui/GitHubIcon";
+import { Reveal } from "../ui/Reveal";
+import styles from "./Hero.module.css";
 
 export function Hero() {
   return (
@@ -48,5 +48,5 @@ export function Hero() {
         </Reveal>
       </div>
     </section>
-  )
+  );
 }
