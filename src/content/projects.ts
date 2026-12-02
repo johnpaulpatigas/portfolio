@@ -55,7 +55,7 @@ export const projects: readonly Project[] = [
     ],
     contribution: "Primary contributor in a three-person repository",
     preview: {
-      src: "/images/liveness-preview.webp",
+      src: `${import.meta.env.BASE_URL}images/liveness-preview.webp`,
       alt: "Liveness Cloud landing page presenting client-side biometric face verification for developers",
       width: 1200,
       height: 750,
@@ -86,7 +86,7 @@ export const projects: readonly Project[] = [
     tags: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Hilt"],
     contribution: "Solo-authored Android application",
     preview: {
-      src: "/images/motofuel-preview.svg",
+      src: `${import.meta.env.BASE_URL}images/motofuel-preview.svg`,
       alt: "MotoFuel Android dashboard showing fuel efficiency, trip metrics, and recent refuels",
       width: 900,
       height: 1100,
@@ -99,7 +99,12 @@ export const projects: readonly Project[] = [
         icon: "github",
         newTab: true,
       },
-      { label: "Preview", href: "/images/motofuel-preview.svg", icon: "eye", newTab: true },
+      {
+        label: "Preview",
+        href: `${import.meta.env.BASE_URL}images/motofuel-preview.svg`,
+        icon: "eye",
+        newTab: true,
+      },
     ],
   },
   {
@@ -126,7 +131,7 @@ export const projects: readonly Project[] = [
     ],
     contribution: "Solo-authored research-oriented application",
     preview: {
-      src: "/images/pfas-preview.webp",
+      src: `${import.meta.env.BASE_URL}images/pfas-preview.webp`,
       alt: "PFAS playground live demo showing parameter controls, sampling engine options, and results panels",
       width: 1200,
       height: 750,
