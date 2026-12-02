@@ -1,0 +1,124 @@
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - var(--header-height));
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.copy {
+  min-width: 0;
+}
+
+.name {
+  max-width: 14ch;
+  margin-bottom: 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(3.1rem, 7.5vw, 6.4rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+}
+
+.role {
+  margin-bottom: 1.5rem;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.introduction {
+  max-width: 52ch;
+  margin-bottom: 2rem;
+  color: var(--muted);
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.github {
+  color: var(--muted);
+}
+
+.github:hover {
+  color: var(--accent);
+}
+
+.portraitWrap {
+  min-width: 0;
+  justify-self: end;
+  width: min(100%, 25rem);
+}
+
+.portrait {
+  position: relative;
+  display: grid;
+  aspect-ratio: 4 / 5;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 2.5rem 2.5rem;
+}
+
+.monogram {
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: clamp(7rem, 13vw, 12rem);
+  letter-spacing: -0.06em;
+  line-height: 1;
+  transform: translateY(-1.2rem);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .portraitWrap {
+    justify-self: start;
+    width: min(100%, 22rem);
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding-block: 3.5rem 4.5rem;
+  }
+
+  .name {
+    font-size: clamp(2.9rem, 12vw, 4rem);
+  }
+
+  .introduction {
+    font-size: 1rem;
+  }
+
+  .actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .actions .button {
+    width: 100%;
+  }
+
+}
