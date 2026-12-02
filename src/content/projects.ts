@@ -90,6 +90,7 @@ export const projects: readonly Project[] = [
       alt: "MotoFuel Android dashboard showing fuel efficiency, trip metrics, and recent refuels",
       width: 900,
       height: 1100,
+      caption: "MotoFuel dashboard preview",
     },
     links: [
       {
